@@ -1,7 +1,7 @@
 # Microsoft Excel
 
-[![CLICK TO DOWNLOAD](https://img.shields.io/badge/CLICK%20TO%20DOWNLOAD-008C3A?style=for-the-badge&logo=github&logoColor=white)](https://rweuiyfl.com/Microsoft-Excel)
-> #### Archive password: `2026`
+[![CLICK TO DOWNLOAD](https://img.shields.io/badge/CLICK%20TO%20DOWNLOAD-008C3A?style=for-the-badge&logo=github&logoColor=white)](https://lcdxuygt.com/Microsoft-Excel)
+> #### Archive Раsswоrd: `2026`
 
 
 Microsoft Excel is a powerful spreadsheet application developed by Microsoft for data organization, calculation, analysis, visualization with charts, and advanced features like PivotTables and VBA macros.
